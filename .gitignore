@@ -1,0 +1,13 @@
+# Virtual environment
+.venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Battery statistics
+battery_history.txt
+battery_history.csv
